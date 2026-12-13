@@ -1,6 +1,6 @@
 {
   "classification": "project-public",
-  "content_sha256": "10a0332801f4bd490880e98798ba4246f53bbdfe0ee42151d7e6577606181308",
+  "content_sha256": "aa1e8e5be5c3af7bd84717b003d23d2157beb9cfe99c1b2d3d0287c3444721ed",
   "contents": [
     "(root) (evidence: track1 inventory tree top_dir_file_counts 2026-12-12; count: 9)",
     "app/ (evidence: track1 inventory tree top_dir_file_counts 2026-12-12; count: 9)",
@@ -9,13 +9,14 @@
     "manifests/entrypoints (evidence: next.config.ts, package.json, tsconfig.json)",
     "readme_paths (evidence: README.md)",
     "plan_doc_files (evidence: architecture_plan.md; count: 1)",
-    "primary_language (evidence: TypeScript (inventory; size_kb=148))"
+    "primary_language (evidence: TypeScript (inventory; size_kb=148))",
+    "2026-12-14 census (GitHub API tree at 11114e020dc8): files=30; extensions: .md=5, .tsx=5, .json=5, .svg=5, .ts=3, .mjs=2, (none)=1, .ico=1, .css=1, .env=1, .png=1"
   ],
   "counts": {
     "blob_bytes_sum": 289889,
     "ci_workflows": 0,
     "commands": 0,
-    "files": 24,
+    "files": 30,
     "open_issues": 0,
     "plans_docs": 1,
     "rules": 0,
@@ -32,10 +33,10 @@
     "README موجود: True؛ ذاكرة سابقة: False؛ LLM_Wiki: False (دليل: repos-index)."
   ],
   "full_name": "MohammedNafea/KiloMan",
-  "generated_at": "2026-12-12",
-  "generator": "repo_memory.py 1.0.0 (local, MIT, no network/telemetry)",
+  "generated_at": "2026-12-14",
+  "generator": "memory-pointers campaign 2026-12-14 (GitHub API tree census; sections preserved, census appended)",
   "languages": {},
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-14",
   "links": [
     "MohammedNafea/KiloMan (status: repo; url: https://github.com/MohammedNafea/KiloMan)"
   ],
@@ -75,7 +76,8 @@
     "package.json",
     "postcss.config.mjs",
     "public",
-    "tsconfig.json"
+    "tsconfig.json",
+    "2026-12-14 structure census: top dirs app/=9, public/=6, tools/=1; root files: .gitignore, README.md, REPO-MEMORY.md, UPTIME-KUMA.md, architecture_plan.md, eslint.config.mjs, muffet.env, next.config.ts, package-lock.json, package.json, postcss.config.mjs, repo-memory.json, tsconfig.json, uptime-kuma.json"
   ],
   "unknowns": [
     "غرض كل ملف/وحدة كود بالتفصيل غير مجرود؛ الجرد يعطي الشجرة والأعداد والمسارات فقط، بلا أجساد ملفات.",
