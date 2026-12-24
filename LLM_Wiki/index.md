@@ -9,7 +9,6 @@
 | وصف GitHub | Kilo Man 2D platformer game |
 | اللغات | TypeScript 96%، CSS 2%، JavaScript 2% |
 | الملفات | 34 ملفاً، 301 KiB |
-| آخر التزام | 2026-12-19 — Merge pull request #8 from MohammedNafea/slice5-dependabot-20261219 |
 
 ## المحتوى في الجذر
 
